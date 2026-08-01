@@ -1,8 +1,8 @@
 import { useState } from 'react'
 import { useLang } from '@/LangContext'
-import horusImg from '@/imports/image-4.png'
-import ashImg from '@/imports/image.png'
-import ninoImg from '@/imports/image-1.png'
+import horusImg from '../imports/image-4.png'
+import ashImg from '../imports/image.png'
+import ninoImg from '../imports/image-1.png'
 
 interface Props {
   onContinue: () => void

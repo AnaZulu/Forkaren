@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import karenImg from '@/imports/image-2.png'
+import karenImg from '../imports/image-2.png'
 import { useLang } from '@/LangContext'
 
 interface Props {
