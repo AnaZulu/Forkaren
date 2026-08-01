@@ -1,0 +1,10 @@
+{
+  "description": "This interactive web app celebrates love and memories through personalized pages, allowing users to share cherished moments, family photos, and heartfelt reasons.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
